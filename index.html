@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun Facts Hub</title>
+    <meta
+      name="description"
+      content="A playful and engaging website full of surprising fun facts for everyone."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">✨ Fun Facts for Curious Minds</p>
+          <h1>Discover tiny truths that make life feel magical.</h1>
+          <p class="hero-text">
+            Browse surprising facts, find new favorites, and let the website surprise you with a fresh little wonder.
+          </p>
+          <div class="hero-actions">
+            <button id="surpriseBtn" class="primary-btn">Surprise Me</button>
+            <button id="favoritesToggle" class="ghost-btn">Show Favorites</button>
+          </div>
+        </div>
+
+        <section class="spotlight-card" aria-live="polite">
+          <p class="spotlight-label">Today’s sparkle</p>
+          <h2 id="spotlightTitle">A tiny fact to brighten your day</h2>
+          <p id="spotlightFact">
+            Tap “Surprise Me” to uncover a fact that might make you smile.
+          </p>
+        </section>
+      </header>
+
+      <section class="controls" aria-label="Fact controls">
+        <label class="search-box" for="searchInput">
+          <span>🔎</span>
+          <input id="searchInput" type="search" placeholder="Search facts..." />
+        </label>
+
+        <div id="categoryBar" class="category-bar" role="tablist" aria-label="Fact categories"></div>
+      </section>
+
+      <section class="stats" aria-label="Fact stats">
+        <div>
+          <strong id="visibleCount">0</strong>
+          <span>facts shown</span>
+        </div>
+        <div>
+          <strong id="favoriteCount">0</strong>
+          <span>favorites</span>
+        </div>
+        <div>
+          <strong id="totalCount">0</strong>
+          <span>total facts</span>
+        </div>
+      </section>
+
+      <section id="factsGrid" class="facts-grid" aria-label="Collection of fun facts"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
